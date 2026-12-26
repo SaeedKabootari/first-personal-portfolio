@@ -23,6 +23,7 @@
   --color-primary: var(--primary);
   --color-foreground: var(--foreground);
   --color-text-secondary: var(--text-secondary);
+  --font-sans: var(--font-jakarta)
 
 
 }
