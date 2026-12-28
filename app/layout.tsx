@@ -16,7 +16,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${jakarta.variable} h-full antialiased`}
+      className={`${jakarta.variable} h-full antialiased scroll-smooth`}
     >
       <body className={`min-h-full flex flex-col ${jakarta.className}`}>{children}</body>
     </html>
