@@ -5,7 +5,7 @@ interface Props {
   name?: string;
   onClick?: () => void;
   id?: string;
-  icon?: React.ComponentType;
+  icon?: React.ReactNode;
   iconPosition?: "right" | "left";
   className?: string;
   disabled?: boolean;
@@ -18,20 +18,24 @@ const Button = ({
   iconPosition,
   className,
   disabled,
-  size= 'md',
+  size = "md",
   onClick,
 }: Props) => {
-  const Icon = icon;
-  const  sizeClasses  = {
-    sm: "px-3 py-2 text-sm",
+  const sizeClasses = {
+    sm: "px-4 py-3 text-sm",
     md: "px-5 py-3 text-base",
     xl: "px-8 py-4 text-lg",
   };
   return (
-    <button onClick={onClick} className={`${className} ${sizeClasses[size]} cursor-pointer border-2 border-solid rounded-full`} type={type} disabled={disabled}>
-      {Icon && iconPosition === "left" && <Icon />}
+    <button
+      onClick={onClick}
+      className={`${className} ${sizeClasses[size]} cursor-pointer border-1 border-solid rounded-full flex justify-center items-center gap-2`}
+      type={type}
+      disabled={disabled}
+    >
+      {icon && iconPosition === "left" && icon}
       {name}
-      {Icon && iconPosition === "right" && <Icon />}
+      {icon && iconPosition === "right" && icon}
     </button>
   );
 };

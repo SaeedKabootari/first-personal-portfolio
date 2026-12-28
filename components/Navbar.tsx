@@ -34,7 +34,7 @@ function Navbar() {
 
   return (
     <div className="flex flex-row items-center justify-between border-2 border-solid border-[#3A4654]/80 rounded-full px-9 bg-[#0B0F14]/60 backdrop-blur-xl fixed top-4 inset-x-6 z-50">
-      <h1>
+      <h1 className="text-xl font-bold">
         SAEED<span className="text-primary font-bold">.</span>
       </h1>
       <nav className="flex gap-4 text-text-secondary">
@@ -43,7 +43,7 @@ function Navbar() {
             key={item.id}
             href={`#${item.id}`}
             onClick={() => setActiveLink(item.id)}
-            className={`relative py-3 group text-sm transition-colors duration-300 ${activeLink === item.id ? "text-white" : "text-text-secondary hover:text-white"}`}
+            className={`text-base relative py-3 group text-sm transition-colors duration-300 ${activeLink === item.id ? "text-white" : "text-text-secondary hover:text-white"}`}
           >
             {item.label}
             <span
