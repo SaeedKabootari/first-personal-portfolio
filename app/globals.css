@@ -10,6 +10,7 @@
   --primary: #6366F1;
   --foreground: #FFFFFF;
   --text-secondary: #A1A1AA;
+  --silver: #C0C4CE;
 }
 
 @theme inline {
@@ -23,9 +24,8 @@
   --color-primary: var(--primary);
   --color-foreground: var(--foreground);
   --color-text-secondary: var(--text-secondary);
-  --font-sans: var(--font-jakarta)
-
-
+  --color-silver: var(--silver);
+  --font-sans: var(--font-jakarta);
 }
 /* 
 @media (prefers-color-scheme: dark) {

@@ -16,9 +16,13 @@ const Hero = () => {
       }}
     >
       <div className="leading-8">
-        <div className="text-text-secondary/85 text-xs  flex items-center gap-3 tracking-[0.2em] ">
+        {/* <div className="text-text-secondary/85 text-xs  flex items-center gap-3 tracking-[0.2em] ">
           FRONTEND DEVELOPER{" "}
           <span className="inline-block h-[1px] w-20 bg-gradient-to-r from-[#8171F5] to-[#668FEF]" />
+        </div> */}
+        <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
+          FRONTEND DEVELOPER
+          <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
         </div>
         <div className="mt-6 text-5xl font-bold text-white">
           Hi, I'm{" "}
