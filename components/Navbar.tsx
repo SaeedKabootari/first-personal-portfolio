@@ -32,6 +32,12 @@ function Navbar() {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    if (window.location.hash !== `#${activeLink}`) {
+      window.history.replaceState(null, "", `#${activeLink}`);
+    }
+  }, [activeLink]);
+
   return (
     <div className="flex flex-row items-center justify-between border-2 border-solid border-[#3A4654]/80 rounded-full px-9 bg-[#0B0F14]/60 backdrop-blur-xl fixed top-4 inset-x-6 z-50">
       <h1 className="text-xl font-bold">
