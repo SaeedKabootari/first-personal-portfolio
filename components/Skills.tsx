@@ -45,33 +45,36 @@ const Skills = () => {
     { name: "Version Control - Git", icon: SiGit },
   ];
   return (
-    <section id="skills"
-    //  className="min-h-dvh px-6 py-20"
-    
-    className="min-h-dvh px-6 py-20 bg-center bg-no-repeat bg-cover"
+    <section
+      id="skills"
+      //  className="min-h-dvh px-6 py-20"
+
+      className="min-h-dvh px-6 py-20 bg-center bg-no-repeat bg-cover flex items-center"
       style={{
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
-      <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
-        WHAT I WORK WITH{" "}
-        <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
-      </div>
-      <div className="mt-6 text-5xl font-bold text-white">
-        My{" "}
-        <span className="text-primary bg-gradient-to-r from-[#8171F5] to-[#668FEF] bg-clip-text text-transparent">
-          Skills.
-        </span>
-      </div>
-      <div className="grid grid-cols-4 gap-4 max-w-5xl mx-auto mt-10">
-        {skills.map((item, index) => (
-          <SkillItem
-            icon={item.icon}
-            size={20}
-            name={item.name}
-            key={item.name}
-          />
-        ))}
+      <div className="max-w-7xl mx-auto w-full">
+        <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
+          WHAT I WORK WITH{" "}
+          <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
+        </div>
+        <div className="mt-6 text-5xl font-bold text-white">
+          My{" "}
+          <span className="text-primary bg-gradient-to-r from-[#8171F5] to-[#668FEF] bg-clip-text text-transparent">
+            Skills.
+          </span>
+        </div>
+        <div className="grid grid-cols-4 gap-4 max-w-5xl mx-auto mt-10">
+          {skills.map((item, index) => (
+            <SkillItem
+              icon={item.icon}
+              size={20}
+              name={item.name}
+              key={item.name}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -1,5 +1,4 @@
 import React from "react";
-
 const experiences = [
   {
     role: "Front-end Developer",
@@ -49,7 +48,7 @@ const Experience = () => {
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
-      <div className="max-w-7xl mx-auto mt-30 flex ">
+      <div className="max-w-7xl mx-auto mt-15 flex">
         {/* left */}
         <div className="w-[45%] sticky top-28 self-start">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
