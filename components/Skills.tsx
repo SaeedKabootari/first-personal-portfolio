@@ -45,7 +45,14 @@ const Skills = () => {
     { name: "Version Control - Git", icon: SiGit },
   ];
   return (
-    <section id="skills" className="min-h-dvh px-6 py-20">
+    <section id="skills"
+    //  className="min-h-dvh px-6 py-20"
+    
+    className="min-h-dvh px-6 py-20 bg-center bg-no-repeat bg-cover"
+      style={{
+        backgroundImage: "url('/images/sky.jpg')",
+      }}
+    >
       <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
         WHAT I WORK WITH{" "}
         <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />

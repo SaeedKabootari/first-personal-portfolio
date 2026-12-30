@@ -4,7 +4,13 @@ import { GraduationCap, Monitor, CodeXml } from "lucide-react";
 
 const About = () => {
   return (
-    <section id="about" className="min-h-dvh px-6 py-20">
+    <section id="about" 
+    // className="min-h-dvh px-6 py-20"
+      className="min-h-dvh px-6 py-20 bg-center bg-no-repeat bg-cover"
+      style={{
+        backgroundImage: "url('/images/sky.jpg')",
+      }}
+    >
       <div className="leading-8">
         <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
           GET TO KNOW ME
