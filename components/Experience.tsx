@@ -42,13 +42,12 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      //  className='min-h-dvh px-6 py-20'
-      className="min-h-dvh px-6 py-20 bg-center bg-no-repeat bg-cover"
+      className="min-h-dvh px-6 py-7 xl:py-10 2xl:py-20 bg-center bg-no-repeat bg-cover"
       style={{
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
-      <div className="max-w-7xl mx-auto mt-15 flex">
+      <div className="max-w-7xl mx-auto mt-6 xl:mt-8 2xl:mt-15 flex">
         {/* left */}
         <div className="w-[45%] sticky top-28 self-start">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
@@ -67,7 +66,7 @@ const Experience = () => {
           </div>
         </div>
         {/* right */}
-        <div className="flex flex-col gap-10 w-[55%] relative">
+        <div className="flex flex-col gap-7 2xl:gap-10 w-[55%] relative">
           <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-[#8171F5]/50 via-[#8171F5]/20 to-transparent"></div>
           {experiences.map((item, index) => (
             <div key={item.company} className="flex flex-col gap-1 relative pl-10">
