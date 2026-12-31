@@ -49,7 +49,7 @@ const Experience = () => {
     >
       <div className="max-w-7xl mx-auto mt-6 xl:mt-8 2xl:mt-15 flex">
         {/* left */}
-        <div data-aos="fade-right" className="w-[45%] sticky top-28 self-start">
+        <div data-aos="fade-down" className="w-[45%] sticky top-28 self-start">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
             MY JOURNEY{" "}
             <span className="inline-block h-px w-28 bg-gradient-to-r from-[#8171F5] to-transparent" />
@@ -67,7 +67,7 @@ const Experience = () => {
         </div>
         {/* right */}
         <div
-          data-aos="fade-left"
+          data-aos="fade-up"
           className="flex flex-col gap-7 2xl:gap-10 w-[55%] relative"
         >
           <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-[#8171F5]/50 via-[#8171F5]/20 to-transparent"></div>
