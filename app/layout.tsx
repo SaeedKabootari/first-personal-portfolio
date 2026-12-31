@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import {Plus_Jakarta_Sans} from 'next/font/google'
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import AOSProvider from "@/components/AOSProvider";
 
 const jakarta = Plus_Jakarta_Sans({
-  variable: '--font-jakarta',
-  subsets: ['latin']
-})
+  variable: "--font-jakarta",
+  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -18,7 +19,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${jakarta.variable} h-full antialiased scroll-smooth`}
     >
-      <body className={`min-h-full flex flex-col ${jakarta.className}`}>{children}</body>
+      <body className={`min-h-full flex flex-col ${jakarta.className}`}>
+        <AOSProvider>{children}</AOSProvider>
+      </body>
     </html>
   );
 }

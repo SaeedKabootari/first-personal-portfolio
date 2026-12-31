@@ -12,7 +12,7 @@ const About = () => {
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
-      <div className="max-w-7xl mx-auto mt-30">
+      <div data-aos="fade-right"  className="max-w-7xl mx-auto mt-30">
         <div className="leading-8">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
             GET TO KNOW ME

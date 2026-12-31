@@ -54,7 +54,7 @@ const Skills = () => {
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
-      <div className="max-w-7xl mx-auto w-full">
+      <div data-aos="fade-right" className="max-w-7xl mx-auto w-full">
         <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
           WHAT I WORK WITH{" "}
           <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
@@ -67,12 +67,21 @@ const Skills = () => {
         </div>
         <div className="grid grid-cols-4 gap-4 max-w-5xl mx-auto mt-10">
           {skills.map((item, index) => (
-            <SkillItem
-              icon={item.icon}
-              size={20}
-              name={item.name}
+            <div
+              // data-aos="fade-right"
+              data-aos={`${index % 2 === 0 ? "fade-left" : "fade-right"}`}
+              // data-aos={
+              //   ["fade-left", "fade-right", "fade-up", "fade-down"][index % 4]
+              // }
+              // data-aos={
+              //   ["fade-left", "fade-right", "fade-up", "fade-down"][
+              //     Math.floor(Math.random() * 4)
+              //   ]
+              // }
               key={item.name}
-            />
+            >
+              <SkillItem icon={item.icon} size={20} name={item.name} />
+            </div>
           ))}
         </div>
       </div>

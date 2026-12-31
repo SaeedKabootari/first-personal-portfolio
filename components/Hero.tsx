@@ -15,13 +15,13 @@ const Hero = () => {
         backgroundImage: "url('/images/hero-bg.png')",
       }}
     >
-      <div className="max-w-7xl mx-auto mt-30">
+      <div data-aos="fade-right" className="max-w-7xl mx-auto mt-30">
         <div className="leading-8">
           {/* <div className="text-text-secondary/85 text-xs  flex items-center gap-3 tracking-[0.2em] ">
           FRONTEND DEVELOPER{" "}
           <span className="inline-block h-[1px] w-20 bg-gradient-to-r from-[#8171F5] to-[#668FEF]" />
         </div> */}
-          <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
+          <div  className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
             FRONTEND DEVELOPER
             <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
           </div>

@@ -49,7 +49,7 @@ const Experience = () => {
     >
       <div className="max-w-7xl mx-auto mt-6 xl:mt-8 2xl:mt-15 flex">
         {/* left */}
-        <div className="w-[45%] sticky top-28 self-start">
+        <div data-aos="fade-right" className="w-[45%] sticky top-28 self-start">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
             MY JOURNEY{" "}
             <span className="inline-block h-px w-28 bg-gradient-to-r from-[#8171F5] to-transparent" />
@@ -66,10 +66,16 @@ const Experience = () => {
           </div>
         </div>
         {/* right */}
-        <div className="flex flex-col gap-7 2xl:gap-10 w-[55%] relative">
+        <div
+          data-aos="fade-left"
+          className="flex flex-col gap-7 2xl:gap-10 w-[55%] relative"
+        >
           <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-[#8171F5]/50 via-[#8171F5]/20 to-transparent"></div>
           {experiences.map((item, index) => (
-            <div key={item.company} className="flex flex-col gap-1 relative pl-10">
+            <div
+              key={item.company}
+              className="flex flex-col gap-1 relative pl-10"
+            >
               <div className="absolute left-0 top-1.5 w-4 h-4 rounded-full border-2 border-[#8171F5] bg-[#0B0F14] shadow-[0_0_12px_rgba(129,113,245,0.4)]"></div>
               <span className="flex items-baseline gap-3">
                 <span className="text-lg text-white font-semibold leading-7">
