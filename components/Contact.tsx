@@ -28,15 +28,13 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      // className="min-h-dvh px-6 pt-20 flex flex-col"
-
-      className="min-h-dvh px-6 pt-20 flex flex-col bg-center bg-no-repeat bg-cover"
+      className="min-h-dvh px-6 pt-7 xl:pt-10 2xl:pt-20 flex flex-col bg-center bg-no-repeat bg-cover"
       style={{
         backgroundImage: "url('/images/sky.jpg')",
       }}
     >
       <div>
-        <div className="max-w-7xl mx-auto mt-30 w-full">
+        <div className="max-w-7xl mx-auto mt-7 xl:mt-15 2xl:mt-30 w-full">
           <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-silver">
             GET IN TOUCH{" "}
             <span className="inline-block h-px w-40 bg-gradient-to-r from-[#8171F5] to-transparent" />
